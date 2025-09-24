@@ -124,6 +124,22 @@ main {
   background: #f0dfb4;
 }
 
+.popover {
+  position: fixed;
+  top: calc(50% - 100px);
+  left: calc(50% - 150px);
+  background-color: #fff;
+  border: 2px solid #600;
+  padding: 1rem;
+  width: 300px;
+  height: 225px;
+  display: none;
+}
+
+.showme {
+  display: block;
+}
+
 @media (width < 800px) {
   body {
     margin: 0;
